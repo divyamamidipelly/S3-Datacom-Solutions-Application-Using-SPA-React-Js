@@ -1,0 +1,56 @@
+* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  color: #f4f8ff;
+  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(15, 83, 170, .55), transparent 55%),
+    linear-gradient(120deg, #02091b, #061d43 55%, #03112b);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .19;
+  background-image:
+    radial-gradient(circle, #8bcaff 1px, transparent 1.7px),
+    radial-gradient(circle, #3e9bff 1px, transparent 1.7px);
+  background-size: 65px 65px, 113px 113px;
+  background-position: 0 0, 32px 28px;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #238cff;
+  color: white;
+}

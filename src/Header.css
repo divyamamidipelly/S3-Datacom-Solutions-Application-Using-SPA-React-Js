@@ -1,0 +1,73 @@
+.main-header {
+  width: 100%;
+  min-height: 85px;
+  padding: 20px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #081c40;
+  border-bottom: 1px solid rgba(150, 205, 255, .2);
+  position: relative;
+  z-index: 10;
+}
+
+.company-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.logo-icon {
+  color: #a1eaff;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #d7e9ff;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #80dcff;
+}
+
+.nav-links .talk-link {
+  border: 1px solid #8edfff;
+  border-radius: 30px;
+  padding: 12px 18px;
+}
+
+@media (max-width: 900px) {
+  .main-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .nav-links {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    gap: 20px;
+  }
+
+  .nav-links a {
+    white-space: nowrap;
+  }
+}

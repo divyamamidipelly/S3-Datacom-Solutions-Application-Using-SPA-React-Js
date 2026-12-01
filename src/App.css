@@ -1,0 +1,34 @@
+/* Full screen website layout */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.website-background {
+  width: 100%;
+  min-height: 100vh;
+  background: transparent;
+}
+
+/* Main pages */
+
+.home-page,
+.solutions-page,
+.insights-page,
+.careers-page,
+.contact-page,
+.howwebuild-page,
+.whatwebuild-page {
+  width: 100%;
+  min-height: 100vh;
+  background: transparent;
+}
+
+/* Responsive background */
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+}
